@@ -73,13 +73,13 @@ body {
   background-color: var(--Gray950);
 }
 
-.blog-tittle {
+.blog-title {
   width: fit-content;
   font-size: 1.65rem;
   font-weight: var(--Weight8);
 }
 
-.blog-tittle:hover {
+.blog-title:hover {
   cursor: pointer;
   color: var(--Yellow);
 }
@@ -104,4 +104,27 @@ body {
 
 .prof-name {
   font-weight: var(--Weight8);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  /* Mobile view blog card */
+  .blog-card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+
+  /* Mobile view title */
+
+  .blog-title {
+    font-size: 1.5rem;
+  }
+
+  .blog-description {
+    font-size: 1rem;
+  }
 }
